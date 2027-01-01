@@ -1,0 +1,173 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:08.016
+Der Bungalow aus dem letzten
+Film bekommt Zuwachs!
+
+00:00:08.346 --> 00:00:10.406
+Auf das Dach kommt eine Solaranlage,
+
+00:00:10.406 --> 00:00:15.156
+ins Haus ein Batteriespeicher und ein Heizstab,
+der Wasser mit Sonnenstrom erwärmt.
+
+00:00:15.486 --> 00:00:18.616
+Müssen wir jetzt noch einmal von
+vorn anfangen? Zum Glück nicht.
+
+00:00:20.266 --> 00:00:24.116
+Schon vor dem Kauf lässt sich die
+neue Technik als geplant eintragen.
+
+00:00:24.446 --> 00:00:26.456
+Im Schema ist sie dann gestrichelt.
+
+00:00:26.786 --> 00:00:28.775
+So siehst du, wie sie ins Haus passt,
+
+00:00:28.775 --> 00:00:31.356
+ohne dass sich an den
+Auswertungen etwas ändert.
+
+00:00:33.000 --> 00:00:35.970
+Ist die Anlage montiert,
+stellst du sie auf „In Betrieb“.
+
+00:00:36.300 --> 00:00:38.917
+Für die Vorhersage trägst
+du die Zahl der Module,
+
+00:00:38.917 --> 00:00:42.069
+ihre Leistung, die Himmelsrichtung
+und die Dachneigung ein.
+
+00:00:43.733 --> 00:00:45.493
+Jetzt fehlt noch die Verbindung.
+
+00:00:45.493 --> 00:00:48.738
+Der Wechselrichter macht aus
+dem Solarstrom Haushaltsstrom.
+
+00:00:48.738 --> 00:00:51.103
+Von ihm bekommt FLUX
+die aktuelle Leistung.
+
+00:00:51.433 --> 00:00:53.330
+Wir legen ihn als neue Quelle an,
+
+00:00:53.330 --> 00:00:56.723
+tragen Adresse und Messwerte
+ein und prüfen die Verbindung.
+
+00:00:57.053 --> 00:00:59.463
+Schon steht die aktuelle Leistung da.
+
+00:01:01.100 --> 00:01:03.510
+Beim Batteriespeicher geht es genauso.
+
+00:01:03.839 --> 00:01:07.850
+FLUX liest den Ladestand und sieht,
+ob er gerade lädt oder entlädt.
+
+00:01:09.500 --> 00:01:12.149
+Der Heizstab sitzt im Warmwasserspeicher.
+
+00:01:12.480 --> 00:01:16.490
+Wir tragen ein, in welcher Höhe,
+denn er erwärmt nur das Wasser über sich.
+
+00:01:16.820 --> 00:01:19.797
+Geschaltet und gemessen wird
+er über ein kleines Relais,
+
+00:01:19.797 --> 00:01:22.030
+das ebenfalls als Quelle eingetragen wird.
+
+00:01:23.666 --> 00:01:25.788
+Damit der Heizstab nicht unnötig läuft,
+
+00:01:25.788 --> 00:01:28.236
+braucht FLUX noch die
+Temperatur im Speicher.
+
+00:01:28.566 --> 00:01:32.016
+Wir ergänzen einen Fühler und
+ordnen ihn dem oberen Bereich zu.
+
+00:01:33.666 --> 00:01:36.476
+Aus einem einfachen Haus ist
+ein vernetztes geworden.
+
+00:01:36.806 --> 00:01:39.201
+Der Heizstab taucht in beiden Bildern auf:
+
+00:01:39.201 --> 00:01:42.336
+einmal als Stromverbraucher
+und einmal als Wärmequelle.
+
+00:01:44.000 --> 00:01:46.234
+Mittags fließt jetzt oft Strom ins Netz,
+
+00:01:46.234 --> 00:01:49.530
+während das Wasser noch lauwarm ist.
+Eine Regel ändert das.
+
+00:01:49.860 --> 00:01:53.550
+Sie schaltet den Heizstab ein,
+wenn genug Sonnenstrom übrig ist.
+
+00:01:53.880 --> 00:01:57.810
+Und sie schaltet ihn wieder aus,
+sobald Strom aus dem Netz nötig wird.
+
+00:01:59.466 --> 00:02:01.316
+So läuft ein sonniger Tag ab.
+
+00:02:01.646 --> 00:02:03.425
+Am Vormittag lädt die Batterie.
+
+00:02:03.425 --> 00:02:06.696
+Danach springt der Heizstab an,
+und das Wasser wird warm.
+
+00:02:07.026 --> 00:02:09.676
+Am Abend versorgt die
+Batterie den Bungalow.
+
+00:02:11.333 --> 00:02:13.743
+Und was muss das Gas noch leisten?
+
+00:02:14.073 --> 00:02:17.243
+FLUX zeigt, wie viel
+Wärme noch vom Gas kommt
+
+00:02:17.243 --> 00:02:20.483
+und wie viel vom Heizstab,
+mit Kosten und CO₂.
+
+00:02:22.133 --> 00:02:26.463
+Was ist passiert? Die Solaranlage war
+erst geplant und ging dann in Betrieb.
+
+00:02:26.793 --> 00:02:30.643
+Wechselrichter, Batterie und Heizstab
+wurden als Quellen verbunden.
+
+00:02:30.973 --> 00:02:33.383
+Der Warmwasserspeicher bekam einen Fühler.
+
+00:02:33.713 --> 00:02:37.483
+Und eine einzige Regel macht aus
+übrigem Sonnenstrom warmes Wasser.
+
+00:02:39.133 --> 00:02:42.263
+Drei neue Geräte,
+vier neue Quellen, eine Regel.
+
+00:02:42.593 --> 00:02:45.163
+Alles, was vorher eingerichtet war,
+ist geblieben.
+
+00:02:45.493 --> 00:02:48.223
+Wie weit man das treiben kann,
+zeigt der nächste Film.

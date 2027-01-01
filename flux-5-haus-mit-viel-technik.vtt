@@ -1,0 +1,176 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:07.145
+Der Bungalow war schnell eingerichtet.
+
+00:00:07.145 --> 00:00:11.216
+Jetzt nehmen wir uns ein Haus vor,
+in dem deutlich mehr Technik steckt.
+
+00:00:11.546 --> 00:00:14.676
+Du siehst nur die Höhepunkte,
+denn die Schritte sind dieselben.
+
+00:00:16.333 --> 00:00:20.343
+Beginnen wir beim Dach. Es besteht in diesem
+Beispielgebäude aus sieben Schichten.
+
+00:00:20.673 --> 00:00:23.030
+Für jede wählst du Material und Dicke.
+
+00:00:23.030 --> 00:00:25.883
+FLUX berechnet daraus,
+wie gut das Dach dämmt.
+
+00:00:26.213 --> 00:00:29.503
+Je kleiner dieser Wert,
+desto weniger Wärme geht verloren.
+
+00:00:31.166 --> 00:00:34.616
+Außenwand, oberste Decke und
+Bodenplatte entstehen genauso.
+
+00:00:34.946 --> 00:00:38.396
+Wer die Schichten nicht kennt,
+nimmt eine Vorlage passend zum Baujahr.
+
+00:00:40.033 --> 00:00:43.303
+Statt Wände einzeln aufzuzählen,
+zeichnest du den Grundriss.
+
+00:00:43.303 --> 00:00:45.483
+Am schnellsten geht das mit dem Bauplan.
+
+00:00:45.813 --> 00:00:47.779
+Du lädst ihn als Foto oder PDF,
+
+00:00:47.779 --> 00:00:51.903
+zeigst FLUX eine bekannte Länge
+und ziehst die Räume darüber auf.
+
+00:00:52.233 --> 00:00:54.403
+Auch verwinkelte Formen sind möglich.
+
+00:00:56.066 --> 00:01:00.876
+FLUX erkennt daran, welche Wand nach draußen
+zeigt und in welche Himmelsrichtung.
+
+00:01:01.206 --> 00:01:04.336
+Das wird später wichtig, wenn die
+Sonne durch die Fenster scheint.
+
+00:01:06.000 --> 00:01:10.009
+Darüber liegt das Obergeschoss.
+Zusammen sind es 14 Räume.
+
+00:01:10.340 --> 00:01:13.308
+Aus dem Plan entsteht ein
+Modell des ganzen Hauses.
+
+00:01:13.308 --> 00:01:16.510
+Du kannst es drehen und jedes
+Geschoss einzeln ansehen.
+
+00:01:18.166 --> 00:01:20.800
+Und dann die Technik! Zwei Solaranlagen,
+
+00:01:20.800 --> 00:01:24.816
+zwei Batteriespeicher, Wärmepumpe,
+Solarthermie und Heizstab.
+
+00:01:25.146 --> 00:01:30.276
+Dazu Klimaanlagen, eine Lüftung mit
+Wärmerückgewinnung, Wallbox und Elektroauto.
+
+00:01:31.933 --> 00:01:35.082
+Besonders schön zeigt sich
+das am Warmwasserspeicher.
+
+00:01:35.082 --> 00:01:36.983
+Drei Geräte können ihn erwärmen:
+
+00:01:37.313 --> 00:01:41.803
+die Solarthermie unten, der Heizstab
+in der Mitte und die Wärmepumpe oben.
+
+00:01:42.133 --> 00:01:45.823
+FLUX weiß, wer wo anschließt und
+wer zuerst an der Reihe ist.
+
+00:01:47.466 --> 00:01:49.156
+Daraus wird das Wärmeschema.
+
+00:01:49.486 --> 00:01:52.642
+Links stehen die Wärmequellen,
+in der Mitte der Speicher,
+
+00:01:52.642 --> 00:01:54.856
+rechts die Räume mit ihren Temperaturen.
+
+00:01:56.500 --> 00:02:01.149
+Das Stromschema zeigt Netz und Solaranlagen,
+die Speicher und alle Verbraucher.
+
+00:02:01.479 --> 00:02:04.626
+Auch das Smart Meter Gateway
+und die Steuerbox sind dabei.
+
+00:02:04.626 --> 00:02:06.850
+Sie ist die Verbindung zum Netzbetreiber.
+
+00:02:08.500 --> 00:02:13.070
+Jetzt mit Messwerten! Morgens liefert
+das Netz, mittags übernimmt die Sonne.
+
+00:02:13.400 --> 00:02:16.450
+Das Auto lädt,
+und die Wärmepumpe füllt den Speicher.
+
+00:02:18.100 --> 00:02:20.990
+Die Messwerte kommen aus ganz
+unterschiedlichen Richtungen:
+
+00:02:21.320 --> 00:02:23.912
+direkt vom Gerät, aus einem anderen System
+
+00:02:23.912 --> 00:02:26.690
+wie Home Assistant oder
+von Hand eingetragen.
+
+00:02:27.020 --> 00:02:29.510
+Für die Auswertung macht
+das keinen Unterschied.
+
+00:02:31.166 --> 00:02:35.256
+Auch die Oberfläche passt sich an.
+Im Bungalow ist das Menü kurz.
+
+00:02:35.586 --> 00:02:38.156
+Hier ist es länger,
+weil es mehr zu sehen gibt.
+
+00:02:39.799 --> 00:02:43.170
+Noch einmal der Reihe nach.
+Schicht für Schicht entstand die Hülle.
+
+00:02:43.500 --> 00:02:45.670
+Aus Räumen wurde ein Grundriss.
+
+00:02:46.000 --> 00:02:47.752
+Dann kam die Technik dazu,
+
+00:02:47.752 --> 00:02:51.930
+und FLUX zeichnete daraus das
+Wärmeschema und das Stromschema.
+
+00:02:52.260 --> 00:02:55.310
+Mit den Messwerten ist das
+ganze Haus zum Leben erwacht.
+
+00:02:56.966 --> 00:03:01.936
+Ob wenige Geräte oder dreißig:
+FLUX bildet das Haus so ab, wie es gebaut ist.
+
+00:03:02.266 --> 00:03:06.116
+Und wenn es das Haus kennt, kann es rechnen.
+Darum geht es im nächsten Film.

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLUX in Videos</title>
+<meta name="description" content="Elf kurze Videos zu FLUX, dem Energiemanagement für zu Hause: von der Installation über Heizlast und Strom bis zu Automatisierungen und Energy Sharing.">
+<meta property="og:title" content="FLUX in Videos">
+<meta property="og:image" content="https://offis-esc.github.io/flux-videos/flux-2-installation.jpg">
+<link rel="icon" href="symbol.png">
+<style>
+:root{color-scheme:light dark;--grund:#f4f6f5;--karte:#fff;--text:#16262f;--neben:#4c616b;--linie:#d9e2dc;--gruen:#2f6600}
+@media (prefers-color-scheme:dark){:root{--grund:#111a1e;--karte:#1a262c;--text:#e8eff2;--neben:#a9bac2;--linie:#2c3b43;--gruen:#9ad14b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--grund);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:1160px;margin:0 auto;padding:0 20px}
+header{padding-top:36px;padding-bottom:20px}
+header .logo{display:inline-block;background:#fff;border-radius:14px;padding:10px 16px}
+header img{height:64px;display:block}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.02em;margin:22px 0 8px}
+header p{margin:0;max-width:62ch;color:var(--neben);font-size:18px}
+header p+p{margin-top:12px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px;padding-top:12px;padding-bottom:36px}
+article{background:var(--karte);border:1px solid var(--linie);border-radius:16px;overflow:hidden;scroll-margin-top:16px}
+.anker{position:absolute}
+.titel{width:100%;aspect-ratio:16/9;display:block}
+article{display:flex;flex-direction:column} article h2+p{margin-bottom:12px} article .fuss{margin-top:auto}
+.bald .titel{opacity:.8} .bald .fuss{font-weight:600}
+details{margin:12px 20px 0} summary{cursor:pointer;color:var(--gruen);font-weight:600} article details p{margin:12px 0 4px;font-size:15px}
+pre{margin:0;padding:10px 12px;background:var(--grund);border:1px solid var(--linie);border-radius:8px;overflow-x:auto;font-size:13px;line-height:1.6}
+article:target{outline:3px solid var(--gruen)}
+video{width:100%;aspect-ratio:16/9;display:block;background:#0c1316}
+h2{font-size:22px;margin:16px 20px 4px} h2 span{color:var(--gruen)}
+article p{margin:0 20px;color:var(--neben)}
+article .fuss{margin-bottom:18px;padding-top:12px;border-top:1px solid var(--linie);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:15px}
+a{color:var(--gruen)} a:focus-visible,video:focus-visible{outline:3px solid var(--gruen);outline-offset:2px}
+footer{border-top:1px solid var(--linie);padding-top:18px;padding-bottom:40px;color:var(--neben);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 22px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="https://github.com/OFFIS-ESC/flux"><img src="logo.png" alt="FLUX, Home Energy Intelligence"></a>
+  <h1>FLUX in Videos</h1>
+  <p>FLUX bringt Gebäude, Heizung, Strom und Elektroauto in einem System zusammen. Es berechnet, wie viel Wärme ein Haus braucht, zeigt live, was Wärmepumpe, Solaranlage, Speicher und Wallbox tun, und steuert sie auf Wunsch nach Sonne, Strompreis und CO₂. Alles läuft auf einem eigenen Rechner zu Hause, kostenlos und quelloffen.</p>
+  <p>Elf kurze Filme führen von der Installation über Heizlast und Strom bis zum Teilen mit den Nachbarn. Jeder behandelt ein Thema und lässt sich einzeln ansehen.</p>
+</header>
+<main>
+    <article id="ueberblick">
+      <video controls preload="none" playsinline poster="flux-1-in-zwei-minuten.jpg?v=267d5fe7" aria-label="FLUX in zwei Minuten">
+        <source src="flux-1-in-zwei-minuten.mp4?v=b5f8bbc4" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-1-in-zwei-minuten.vtt?v=05593b01">
+      </video>
+      <h2><span>1</span> FLUX in zwei Minuten</h2>
+      <p>Der schnelle Überblick: was ein Haus braucht, was es wirklich verbraucht und wie FLUX beides zusammenbringt.</p>
+      <p class="fuss">1:52 Minuten <a href="flux-1-in-zwei-minuten.mp4?v=b5f8bbc4" download="flux-1-in-zwei-minuten.mp4">Herunterladen (17 MB)</a></p>
+    </article>
+    <article id="installation"><span id="einrichtung" class="anker"></span>
+      <video controls preload="none" playsinline poster="flux-2-installation.jpg?v=11ec305b" aria-label="Installation">
+        <source src="flux-2-installation.mp4?v=6d500af8" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-2-installation.vtt?v=e91b0095">
+      </video>
+      <h2><span>2</span> Installation</h2>
+      <p>Drei Wege, ein Ergebnis: Home Assistant, Raspberry Pi mit Docker oder direkt auf dem Mac.</p>
+      <details><summary>Befehle zum Kopieren</summary>
+        <p>Erst umsehen: Demo starten, danach im Browser die Adresse des Rechners mit <code>:3100</code> öffnen</p>
+        <pre tabindex="0">docker run --rm -p 3100:3100 -e FLUX_DEMO=1 ghcr.io/offis-esc/flux</pre>
+        <p>Raspberry Pi oder kleiner Server: Docker installieren</p>
+        <pre tabindex="0">curl -fsSL https://get.docker.com | sh</pre>
+        <p>Ordner anlegen, Datei laden, FLUX starten</p>
+        <pre tabindex="0">mkdir -p ~/flux &amp;&amp; cd ~/flux
+curl -O https://raw.githubusercontent.com/OFFIS-ESC/flux/main/docker-compose.yml
+sudo docker compose up -d</pre>
+        <p>Home Assistant: diese Adresse unter Repositorys eintragen</p>
+        <pre tabindex="0">https://github.com/OFFIS-ESC/flux#home-assistant</pre>
+        <p>FLUX mit Docker aktualisieren</p>
+        <pre tabindex="0">cd ~/flux
+sudo docker compose pull &amp;&amp; sudo docker compose up -d</pre>
+        <p>Auf dem Mac und unter Linux ohne Docker: im entpackten Ordner von FLUX <code>bash einrichten.sh --leer</code>, siehe <a href="https://github.com/OFFIS-ESC/flux#direkt-mac-linux">Anleitung auf GitHub</a></p>
+      </details>
+      <p class="fuss">3:49 Minuten <a href="flux-2-installation.mp4?v=6d500af8" download="flux-2-installation.mp4">Herunterladen (29 MB)</a></p>
+    </article>
+    <article id="ersteinrichtung">
+      <video controls preload="none" playsinline poster="flux-3-ersteinrichtung.jpg?v=f44bbaac" aria-label="Ersteinrichtung">
+        <source src="flux-3-ersteinrichtung.mp4?v=b58a5419" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-3-ersteinrichtung.vtt?v=efe46dcd">
+      </video>
+      <h2><span>3</span> Ersteinrichtung</h2>
+      <p>Schritt für Schritt am Beispiel eines Bungalows: Haus beschreiben, Zähler und Heizung verbinden.</p>
+      <p class="fuss">5:16 Minuten <a href="flux-3-ersteinrichtung.mp4?v=b58a5419" download="flux-3-ersteinrichtung.mp4">Herunterladen (60 MB)</a></p>
+    </article>
+    <article id="bungalow">
+      <video controls preload="none" playsinline poster="flux-4-bungalow-erweitert.jpg?v=d7ee4ac4" aria-label="Der Bungalow wächst mit">
+        <source src="flux-4-bungalow-erweitert.mp4?v=f8be1dc0" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-4-bungalow-erweitert.vtt?v=3f8ac9da">
+      </video>
+      <h2><span>4</span> Der Bungalow wächst mit</h2>
+      <p>Solaranlage, Speicher und Wärmepumpe kommen dazu. Neue Technik wird ergänzt, nicht neu eingerichtet.</p>
+      <p class="fuss">3:08 Minuten <a href="flux-4-bungalow-erweitert.mp4?v=f8be1dc0" download="flux-4-bungalow-erweitert.mp4">Herunterladen (35 MB)</a></p>
+    </article>
+    <article id="viel-technik">
+      <video controls preload="none" playsinline poster="flux-5-haus-mit-viel-technik.jpg?v=64915f8c" aria-label="Ein Haus mit viel Technik">
+        <source src="flux-5-haus-mit-viel-technik.mp4?v=99a2bbeb" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-5-haus-mit-viel-technik.vtt?v=3ffcf947">
+      </video>
+      <h2><span>5</span> Ein Haus mit viel Technik</h2>
+      <p>Zwei Etagen, 14 Räume und Technik im ganzen Haus: Hülle, Grundriss, Geräte und Messwerte.</p>
+      <p class="fuss">3:26 Minuten <a href="flux-5-haus-mit-viel-technik.mp4?v=99a2bbeb" download="flux-5-haus-mit-viel-technik.mp4">Herunterladen (33 MB)</a></p>
+    </article>
+    <article id="heizlast">
+      <video controls preload="none" playsinline poster="flux-6-waermepumpe.jpg?v=b1207e9f" aria-label="Heizlast planen">
+        <source src="flux-6-waermepumpe.mp4?v=ba1337ff" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-6-waermepumpe.vtt?v=6a8fcbf0">
+      </video>
+      <h2><span>6</span> Heizlast planen</h2>
+      <p>Passt eine Wärmepumpe in dieses Haus? Wie viel Wärme jeder Raum braucht und welche Änderung wie viel bewirkt.</p>
+      <p class="fuss">4:33 Minuten <a href="flux-6-waermepumpe.mp4?v=ba1337ff" download="flux-6-waermepumpe.mp4">Herunterladen (40 MB)</a></p>
+    </article>
+    <article id="messung">
+      <video controls preload="none" playsinline poster="flux-7-messung.jpg?v=cb586d8b" aria-label="Rechnung trifft Wirklichkeit">
+        <source src="flux-7-messung.mp4?v=38ac9455" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-7-messung.vtt?v=cdf0b8c1">
+      </video>
+      <h2><span>7</span> Rechnung trifft Wirklichkeit</h2>
+      <p>Stimmt die berechnete Heizlast? FLUX prüft sie mit echten Messwerten und erklärt den Unterschied.</p>
+      <p class="fuss">3:18 Minuten <a href="flux-7-messung.mp4?v=38ac9455" download="flux-7-messung.mp4">Herunterladen (29 MB)</a></p>
+    </article>
+    <article id="strom">
+      <video controls preload="none" playsinline poster="flux-8-strom.jpg?v=a6e34639" aria-label="Strom verstehen und nutzen">
+        <source src="flux-8-strom.mp4?v=50af94ae" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-8-strom.vtt?v=7ff7f0ac">
+      </video>
+      <h2><span>8</span> Strom verstehen und nutzen</h2>
+      <p>Woher der Strom kommt, was er kostet und wann es sich lohnt, ihn zu nutzen.</p>
+      <p class="fuss">3:33 Minuten <a href="flux-8-strom.mp4?v=50af94ae" download="flux-8-strom.mp4">Herunterladen (28 MB)</a></p>
+    </article>
+    <article id="waerme"><span id="wasser" class="anker"></span>
+      <video controls preload="none" playsinline poster="flux-9-heizung.jpg?v=3bc5a76e" aria-label="Heizung und Warmwasser im Betrieb">
+        <source src="flux-9-heizung.mp4?v=02dcd6b9" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-9-heizung.vtt?v=ff43a7af">
+      </video>
+      <h2><span>9</span> Heizung und Warmwasser im Betrieb</h2>
+      <p>Sehen, was die Heizung tut, ob sie gut läuft und was morgen ansteht.</p>
+      <p class="fuss">3:01 Minuten <a href="flux-9-heizung.mp4?v=02dcd6b9" download="flux-9-heizung.mp4">Herunterladen (29 MB)</a></p>
+    </article>
+    <article id="automatisierungen">
+      <video controls preload="none" playsinline poster="flux-10-automatisierungen.jpg?v=bd12cb41" aria-label="Automatisierungen">
+        <source src="flux-10-automatisierungen.mp4?v=2d224933" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-10-automatisierungen.vtt?v=10c5c617">
+      </video>
+      <h2><span>10</span> Automatisierungen</h2>
+      <p>Wenn etwas passiert, dann tu etwas: melden, schalten und Auffälliges erkennen.</p>
+      <p class="fuss">4:30 Minuten <a href="flux-10-automatisierungen.mp4?v=2d224933" download="flux-10-automatisierungen.mp4">Herunterladen (36 MB)</a></p>
+    </article>
+    <article id="energy-sharing">
+      <video controls preload="none" playsinline poster="flux-11-energy-sharing.jpg?v=43f40158" aria-label="Strom mit den Nachbarn teilen">
+        <source src="flux-11-energy-sharing.mp4?v=c3426b04" type="video/mp4">
+        <track kind="captions" srclang="de" label="Deutsch" src="flux-11-energy-sharing.vtt?v=d9959aa6">
+      </video>
+      <h2><span>11</span> Strom mit den Nachbarn teilen</h2>
+      <p>Energy Sharing: wie aus dem Heimspeicher verlässliches Teilen wird.</p>
+      <p class="fuss">3:07 Minuten <a href="flux-11-energy-sharing.mp4?v=c3426b04" download="flux-11-energy-sharing.mp4">Herunterladen (25 MB)</a></p>
+    </article>
+</main>
+<footer><span>© OFFIS e.V.</span><a href="https://github.com/OFFIS-ESC/flux">FLUX auf GitHub</a><a href="https://www.offis.de/impressum.html">Impressum</a><a href="https://www.offis.de/datenschutz.html">Datenschutz</a></footer>
+</body>
+</html>

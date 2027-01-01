@@ -1,0 +1,204 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:07.536
+So sieht FLUX aus, wenn alles läuft.
+
+00:00:07.866 --> 00:00:10.224
+In diesem Film kommt
+es auf deinen Rechner.
+
+00:00:10.224 --> 00:00:13.076
+Was danach eingestellt wird,
+zeigt der nächste Film.
+
+00:00:14.733 --> 00:00:16.209
+Du brauchst einen Rechner,
+
+00:00:16.209 --> 00:00:20.183
+der immer eingeschaltet ist und im
+selben Netz hängt wie deine Geräte.
+
+00:00:20.513 --> 00:00:25.083
+Bedient wird FLUX im Browser,
+also am Computer, am Tablet oder am Handy.
+
+00:00:26.733 --> 00:00:31.143
+Möchtest du dich erst umsehen? Dafür gibt
+es eine Demo mit einem erfundenen Haus.
+
+00:00:31.473 --> 00:00:35.070
+Sie fragt keine Geräte ab und
+verändert nichts auf deinem Rechner.
+
+00:00:35.070 --> 00:00:36.923
+Beim Beenden ist alles wieder weg.
+
+00:00:38.566 --> 00:00:41.456
+Für die richtige Installation
+gibt es drei Wege.
+
+00:00:41.786 --> 00:00:44.836
+Läuft bei dir schon Home Assistant,
+nimm die App dafür.
+
+00:00:45.166 --> 00:00:48.936
+Hast du einen Raspberry Pi oder einen
+kleinen Server, nimm den Weg mit Docker.
+
+00:00:49.266 --> 00:00:53.436
+Steht zu Hause ein Mac, der immer läuft,
+installierst du FLUX direkt darauf.
+
+00:00:55.100 --> 00:00:57.128
+Beginnen wir mit dem Raspberry Pi.
+
+00:00:57.128 --> 00:01:00.470
+Er braucht das Betriebssystem
+in der Ausgabe mit 64 Bit.
+
+00:01:00.800 --> 00:01:04.010
+Öffne das Terminal.
+Der erste Befehl installiert Docker.
+
+00:01:04.340 --> 00:01:07.870
+Das ist ein Programm,
+in dem FLUX fertig eingerichtet läuft.
+
+00:01:09.533 --> 00:01:13.611
+Danach legst du einen Ordner an und
+lädst eine kleine Datei hinein.
+
+00:01:13.611 --> 00:01:15.863
+Darin steht, wie FLUX gestartet wird.
+
+00:01:16.193 --> 00:01:18.813
+Der letzte Befehl holt
+FLUX und startet es.
+
+00:01:18.813 --> 00:01:22.043
+Nach einem Stromausfall
+startet es von selbst wieder.
+
+00:01:22.373 --> 00:01:25.903
+Die Befehle findest du unter diesem Video,
+abtippen musst du sie nicht.
+
+00:01:27.566 --> 00:01:30.296
+In Home Assistant geht es ohne Terminal.
+
+00:01:30.626 --> 00:01:34.636
+Öffne die Einstellungen, dann Apps,
+und wähle „App installieren“.
+
+00:01:34.966 --> 00:01:37.910
+Oben rechts findest du
+den Punkt „Repositorys“.
+
+00:01:37.910 --> 00:01:40.416
+Dort trägst du die Adresse von FLUX ein.
+
+00:01:42.066 --> 00:01:46.556
+Jetzt erscheint FLUX in der Liste.
+Installieren, starten, fertig.
+
+00:01:46.886 --> 00:01:49.216
+Du findest es links in der Seitenleiste.
+
+00:01:49.546 --> 00:01:51.731
+Ein eigenes Passwort ist dort nicht nötig,
+
+00:01:51.731 --> 00:01:54.436
+denn du bist ja schon bei
+Home Assistant angemeldet.
+
+00:01:56.099 --> 00:02:00.189
+Dieser Weg funktioniert mit dem
+Betriebssystem Home Assistant OS.
+
+00:02:00.519 --> 00:02:04.769
+Läuft Home Assistant bei dir selbst in Docker,
+nimm den Weg vom Raspberry Pi.
+
+00:02:06.433 --> 00:02:11.723
+Auf dem Mac installierst du zuerst Node.js,
+das ist die Umgebung, in der FLUX läuft.
+
+00:02:12.053 --> 00:02:15.663
+Dann lädst du die neueste Version
+von FLUX herunter und entpackst sie.
+
+00:02:17.299 --> 00:02:21.309
+Öffne das Terminal in diesem Ordner
+und starte das Einrichtungsskript.
+
+00:02:21.639 --> 00:02:24.028
+Es fragt nach dem Passwort deines Macs,
+
+00:02:24.028 --> 00:02:27.089
+damit FLUX nach jedem
+Neustart von selbst startet.
+
+00:02:27.419 --> 00:02:29.589
+Auch unter Linux funktioniert dieser Weg.
+
+00:02:31.233 --> 00:02:33.083
+Ab hier ist wieder alles gleich.
+
+00:02:33.413 --> 00:02:36.417
+Öffne den Browser und gib die
+Adresse des Rechners ein,
+
+00:02:36.417 --> 00:02:38.383
+dahinter einen Doppelpunkt und 3000.
+
+00:02:38.713 --> 00:02:41.603
+Direkt auf dem Mac heißt
+die Adresse „localhost“.
+
+00:02:43.266 --> 00:02:45.996
+Beim ersten Mal lautet
+das Passwort „flux“.
+
+00:02:46.326 --> 00:02:51.456
+Weil das jeder weiß, legst du sofort ein
+eigenes fest. Vorher geht es nicht weiter.
+
+00:02:53.099 --> 00:02:55.669
+Neue Versionen meldet FLUX von selbst.
+
+00:02:55.999 --> 00:02:59.849
+Auf dem Mac spielst du sie mit einem
+Klick ein, auf Wunsch auch nachts.
+
+00:03:00.179 --> 00:03:01.904
+Mit Docker genügt ein Befehl,
+
+00:03:01.904 --> 00:03:05.709
+und in Home Assistant aktualisierst
+du FLUX wie jede andere App.
+
+00:03:07.366 --> 00:03:10.496
+Blicken wir kurz zurück.
+Drei Wege führen zu FLUX:
+
+00:03:10.826 --> 00:03:12.302
+die App in Home Assistant,
+
+00:03:12.302 --> 00:03:16.276
+Docker auf dem Raspberry Pi oder die
+direkte Installation auf dem Mac.
+
+00:03:16.606 --> 00:03:19.461
+Auf Raspberry Pi und Mac
+öffnest du FLUX danach
+
+00:03:19.461 --> 00:03:22.376
+im Browser und legst dein
+eigenes Passwort fest.
+
+00:03:24.033 --> 00:03:26.123
+FLUX läuft und ist noch leer.
+
+00:03:26.453 --> 00:03:29.343
+Im nächsten Film richten wir
+damit ein ganzes Haus ein.

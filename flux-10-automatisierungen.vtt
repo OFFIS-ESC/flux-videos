@@ -1,0 +1,238 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:09.776
+Drei Uhr nachts. Der Gefrierschrank fällt aus,
+und niemand merkt es. Oder doch?
+
+00:00:11.433 --> 00:00:14.356
+In anderen Filmen hast du
+schon einzelne Regeln gesehen,
+
+00:00:14.356 --> 00:00:17.123
+zum Beispiel den Heizstab,
+der mit Sonnenstrom läuft.
+
+00:00:17.453 --> 00:00:20.583
+Jetzt schauen wir genauer hin,
+was damit alles möglich ist.
+
+00:00:22.233 --> 00:00:26.963
+Jede Regel besteht aus zwei Teilen.
+Wenn etwas eintritt, dann geschieht etwas.
+
+00:00:27.293 --> 00:00:30.823
+Beides wählst du aus Listen aus.
+Programmieren musst du nicht.
+
+00:00:32.466 --> 00:00:34.244
+Beginnen wir mit dem Gefrierschrank.
+
+00:00:34.244 --> 00:00:37.996
+Wenn er drei Stunden lang weniger als
+zehn Watt braucht, stimmt etwas nicht.
+
+00:00:38.326 --> 00:00:41.536
+Dann schickt FLUX eine Nachricht
+aufs Handy. Mehr ist es nicht.
+
+00:00:43.200 --> 00:00:47.290
+Warum erst nach drei Stunden?
+Ein Gefrierschrank macht von selbst Pausen.
+
+00:00:47.620 --> 00:00:51.630
+Die Wartezeit sorgt dafür,
+dass nicht jede Pause einen Alarm auslöst.
+
+00:00:53.266 --> 00:00:55.756
+Regeln können auch mehrere
+Bedingungen verbinden.
+
+00:00:56.086 --> 00:00:58.524
+Niemand ist zu Hause,
+und trotzdem läuft Wasser?
+
+00:00:58.524 --> 00:01:00.656
+Dann ist vielleicht ein Schlauch geplatzt.
+
+00:01:00.986 --> 00:01:05.636
+Schon beim ersten Liter meldet sich FLUX.
+Im Alltag bleibt dieselbe Regel stumm.
+
+00:01:07.300 --> 00:01:11.236
+Die Sonne scheint, aber eine der beiden
+Solaranlagen antwortet nicht mehr.
+
+00:01:11.236 --> 00:01:13.789
+Ohne Meldung fällt das
+oft erst nach Wochen auf.
+
+00:01:14.119 --> 00:01:16.610
+Hier kommt die Nachricht
+nach einer Viertelstunde.
+
+00:01:16.940 --> 00:01:19.510
+Mit einem Zeitfenster gilt
+die Regel nur tagsüber,
+
+00:01:19.510 --> 00:01:22.389
+denn nachts schaltet sich ein
+Wechselrichter ohnehin ab.
+
+00:01:24.033 --> 00:01:26.170
+Nicht jede Nachricht ist eine schlechte.
+
+00:01:26.170 --> 00:01:29.643
+Fällt der Strompreis an der Börse
+unter null, sagt FLUX Bescheid.
+
+00:01:29.973 --> 00:01:33.743
+Mit einem dynamischen Tarif ist das ein
+guter Moment für die Waschmaschine.
+
+00:01:35.399 --> 00:01:38.458
+Kurz vor Mitternacht kommt
+auf Wunsch die Tagesbilanz,
+
+00:01:38.458 --> 00:01:40.609
+mit Verbrauch, Einspeisung und Kosten.
+
+00:01:42.266 --> 00:01:46.436
+Bis hierhin hat FLUX nur Bescheid gesagt.
+Jetzt wird es selbst aktiv!
+
+00:01:46.766 --> 00:01:51.096
+Den Heizstab kennst du schon.
+Im Beispielhaus hat seine Regel drei Bedingungen:
+
+00:01:51.426 --> 00:01:57.177
+Es ist zwischen 10 und 16:30 Uhr,
+seit drei Minuten sind mehr als 1.600 Watt übrig,
+
+00:01:57.177 --> 00:02:00.156
+und das Wasser ist oben
+kälter als 50 Grad.
+
+00:02:01.799 --> 00:02:04.849
+An den farbigen Punkten siehst du,
+woran es gerade liegt.
+
+00:02:05.179 --> 00:02:08.629
+Zwei Bedingungen sind schon erfüllt,
+es fehlt nur noch die Sonne.
+
+00:02:08.959 --> 00:02:10.809
+Und jetzt schaltet er ein!
+
+00:02:12.466 --> 00:02:14.316
+Genauso wichtig ist das Ende.
+
+00:02:14.646 --> 00:02:16.071
+Der Heizstab geht aus,
+
+00:02:16.071 --> 00:02:21.056
+wenn das Wasser 55 Grad erreicht hat
+oder wenn Strom aus dem Netz nötig wird.
+
+00:02:22.700 --> 00:02:24.683
+Manche Regeln startest du selbst.
+
+00:02:24.683 --> 00:02:28.470
+Ein Tipp auf die Kachel,
+und ein Ladegerät läuft sechs Stunden.
+
+00:02:28.800 --> 00:02:30.730
+Danach schaltet es von allein ab.
+
+00:02:31.060 --> 00:02:35.070
+Welche Kacheln auf der Übersicht stehen,
+legt jeder im Haushalt für sich fest.
+
+00:02:36.733 --> 00:02:39.383
+Auch ein Taster an der Wand
+kann eine Regel starten.
+
+00:02:39.713 --> 00:02:43.803
+Nach dem Essen genügt ein Druck,
+und der Saugroboter reinigt die Küche.
+
+00:02:44.133 --> 00:02:46.703
+Wo sie liegt, weiß FLUX aus dem Grundriss.
+
+00:02:48.366 --> 00:02:51.496
+Eine Regel kann auch mehrere
+Schritte nacheinander ausführen.
+
+00:02:51.826 --> 00:02:56.302
+Zuerst fährt die eine Batterie sanft herunter,
+erst danach übernimmt die andere.
+
+00:02:56.302 --> 00:02:58.316
+So arbeiten sie nicht gegeneinander.
+
+00:02:59.966 --> 00:03:01.950
+Für jede Regel muss man vorher wissen,
+
+00:03:01.950 --> 00:03:04.456
+was schiefgehen kann.
+Was ist mit allem anderen?
+
+00:03:04.786 --> 00:03:07.356
+Dafür gibt es die Erkennung
+von Auffälligkeiten.
+
+00:03:08.999 --> 00:03:13.009
+FLUX lernt, wie viel ein Gerät an
+einem gewöhnlichen Tag verbraucht.
+
+00:03:13.339 --> 00:03:16.207
+Braucht es plötzlich viel
+mehr oder fast nichts mehr,
+
+00:03:16.207 --> 00:03:19.669
+bekommst du eine Meldung.
+Eine Regel hast du dafür nie angelegt.
+
+00:03:21.333 --> 00:03:26.223
+Zu jeder Meldung steht dabei, warum sie kam.
+War sie berechtigt oder ein Fehlalarm?
+
+00:03:26.553 --> 00:03:30.243
+Aus deinen Antworten leitet FLUX
+Vorschläge ab, wie es besser wird.
+
+00:03:31.899 --> 00:03:34.389
+Ein Rat zum Schluss: Fang klein an.
+
+00:03:34.719 --> 00:03:39.049
+Jede neue Regel kannst du erst von Hand
+ausprobieren und danach scharf schalten.
+
+00:03:39.379 --> 00:03:43.389
+Lass FLUX nur dort schalten, wo auch bei
+einem Ausfall nichts passieren kann.
+
+00:03:45.033 --> 00:03:47.043
+Drei Stufen hast du kennengelernt.
+
+00:03:47.373 --> 00:03:52.023
+FLUX meldet sich, wenn der Gefrierschrank
+ausfällt oder im leeren Haus Wasser läuft.
+
+00:03:52.353 --> 00:03:55.723
+FLUX handelt und macht aus
+Sonnenstrom warmes Wasser.
+
+00:03:56.053 --> 00:04:00.223
+Und FLUX lernt, was normal ist,
+und bemerkt, womit niemand gerechnet hat.
+
+00:04:01.866 --> 00:04:05.068
+Sechs Uhr morgens.
+Auf dem Handy steht eine Nachricht,
+
+00:04:05.068 --> 00:04:07.796
+und im Gefrierschrank
+ist noch alles gefroren.
+
+00:04:08.126 --> 00:04:10.456
+Niemand hat hingeschaut. FLUX schon.

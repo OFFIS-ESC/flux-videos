@@ -1,0 +1,255 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:08.467
+Die Gasheizung in unserem Bungalow
+ist in die Jahre gekommen.
+
+00:00:08.467 --> 00:00:10.016
+Passt hier eine Wärmepumpe?
+
+00:00:10.346 --> 00:00:12.618
+Die Antwort steckt nicht
+im Heizungskeller,
+
+00:00:12.618 --> 00:00:14.996
+sondern in den Wänden
+und in den Heizkörpern.
+
+00:00:16.633 --> 00:00:20.163
+Ein Haus verliert ständig Wärme,
+und die Heizung füllt sie nach.
+
+00:00:20.493 --> 00:00:23.205
+Wie viel sie am kältesten
+Tag nachfüllen muss,
+
+00:00:23.205 --> 00:00:25.623
+heißt Heizlast. Genau das berechnet FLUX.
+
+00:00:27.266 --> 00:00:29.791
+Dafür muss klar sein,
+wie kalt es werden kann.
+
+00:00:29.791 --> 00:00:32.316
+Für jeden Ort gibt es
+einen festgelegten Wert.
+
+00:00:32.646 --> 00:00:36.016
+Er steht auf einer Karte im Internet,
+die FLUX dir verlinkt.
+
+00:00:36.346 --> 00:00:39.236
+Für den Bungalow nehmen
+wir minus 10 Grad an.
+
+00:00:40.900 --> 00:00:43.256
+Die Dämmung der Wände
+kennen die wenigsten.
+
+00:00:43.256 --> 00:00:46.270
+FLUX schlägt deshalb Werte vor,
+die zum Baujahr passen.
+
+00:00:46.600 --> 00:00:50.198
+Der U-Wert sagt, wie viel Wärme
+durch einen Quadratmeter geht.
+
+00:00:50.198 --> 00:00:51.650
+Je kleiner, desto besser.
+
+00:00:53.300 --> 00:00:55.310
+Jetzt zeichnen wir den Grundriss.
+
+00:00:55.640 --> 00:00:58.165
+FLUX erkennt daran,
+welche Wände nach draußen
+
+00:00:58.165 --> 00:01:00.690
+zeigen und welche Räume
+nebeneinander liegen.
+
+00:01:01.020 --> 00:01:02.666
+Dann ergänzen wir die Fenster.
+
+00:01:02.666 --> 00:01:06.070
+Ohne Grundriss kannst du die
+Außenwände auch einfach antippen.
+
+00:01:07.733 --> 00:01:12.703
+Das Ergebnis: Der Bungalow braucht
+am kältesten Tag 9,7 Kilowatt.
+
+00:01:13.033 --> 00:01:16.010
+Rund ein Drittel davon
+entfällt auf das Wohnzimmer,
+
+00:01:16.010 --> 00:01:18.403
+denn es ist groß und hat zwei Außenwände.
+
+00:01:20.066 --> 00:01:23.942
+Und wohin geht sie? Das meiste
+verschwindet durch die Wände,
+
+00:01:23.942 --> 00:01:28.076
+danach folgen Boden, Fenster und
+die Decke zum kalten Dachboden.
+
+00:01:29.733 --> 00:01:31.247
+Jetzt zu den Heizkörpern.
+
+00:01:31.247 --> 00:01:34.943
+Wir messen Höhe und Länge,
+und FLUX schlägt die Leistung vor.
+
+00:01:35.273 --> 00:01:38.403
+Je wärmer das Wasser,
+desto mehr Wärme geben sie ab.
+
+00:01:38.733 --> 00:01:43.223
+Eine Wärmepumpe arbeitet aber umso sparsamer,
+je kühler das Wasser sein darf.
+
+00:01:44.866 --> 00:01:48.556
+FLUX rechnet für jeden Raum aus,
+wie warm das Wasser sein muss.
+
+00:01:48.886 --> 00:01:52.736
+Das Bad braucht 79 Grad, die Küche nur 57.
+
+00:01:53.066 --> 00:01:56.756
+Denn das Bad soll besonders warm sein
+und heizt seine Nachbarräume mit.
+
+00:01:57.086 --> 00:01:59.481
+Weil alle Heizkörper
+dasselbe Wasser bekommen,
+
+00:01:59.481 --> 00:02:02.136
+bestimmt das Bad die
+Temperatur für das ganze Haus.
+
+00:02:03.799 --> 00:02:07.962
+Was wäre, wenn wir nur im Bad und im
+Flur größere Heizkörper einbauen?
+
+00:02:07.962 --> 00:02:09.329
+Wir ändern zwei Zahlen.
+
+00:02:09.659 --> 00:02:15.189
+Rechnerisch genügen jetzt 61 Grad statt 79,
+ohne dass am Haus etwas gedämmt wurde.
+
+00:02:16.833 --> 00:02:19.563
+Als Nächstes dämmen wir
+die Decke zum Dachboden.
+
+00:02:19.893 --> 00:02:22.735
+Die Heizlast sinkt von
+9,7 auf 8,7 Kilowatt,
+
+00:02:22.735 --> 00:02:26.223
+und das Wasser darf noch
+einmal drei Grad kühler sein.
+
+00:02:27.866 --> 00:02:32.196
+Mit neuen Fenstern sind es
+noch 7,5 Kilowatt und 55 Grad.
+
+00:02:33.833 --> 00:02:36.723
+Nebeneinander sieht man,
+was welche Maßnahme bringt.
+
+00:02:37.053 --> 00:02:41.361
+Der größte Schritt bei der Wassertemperatur
+waren hier zwei neue Heizkörper.
+
+00:02:41.361 --> 00:02:44.423
+Ein anderes Haus kann ein
+ganz anderes Ergebnis haben.
+
+00:02:46.066 --> 00:02:48.791
+Wer es genau wissen will,
+klappt einen Raum auf.
+
+00:02:48.791 --> 00:02:51.516
+Dort steht der ganze
+Rechenweg mit allen Zahlen.
+
+00:02:53.166 --> 00:02:57.256
+Eines kennt FLUX allerdings nicht:
+die Rohre in deinem Haus.
+
+00:02:57.586 --> 00:03:01.676
+Ein Raum wird nur warm, wenn auch genug
+Wasser durch den Heizkörper fließt.
+
+00:03:02.006 --> 00:03:05.745
+Ist ein Rohr zu eng oder der
+Widerstand zu groß, kommt zu wenig an.
+
+00:03:05.745 --> 00:03:08.256
+Dann reicht auch ein
+großer Heizkörper nicht.
+
+00:03:09.899 --> 00:03:12.730
+Auch die Heizlast selbst
+berechnet FLUX vereinfacht.
+
+00:03:12.730 --> 00:03:15.669
+Es ersetzt deshalb keine
+Planung durch eine Fachkraft.
+
+00:03:15.999 --> 00:03:18.881
+Ob eine Wärmepumpe in der
+Praxis so sparsam läuft,
+
+00:03:18.881 --> 00:03:22.569
+wie es theoretisch möglich ist,
+kann es nicht verbindlich sagen.
+
+00:03:22.899 --> 00:03:26.749
+Klarheit bringt meist erst eine Messung,
+wie viel Wasser wirklich fließt.
+
+00:03:28.399 --> 00:03:32.489
+Aber du verstehst jetzt die Zusammenhänge
+und kannst die richtigen Fragen stellen.
+
+00:03:32.819 --> 00:03:36.669
+Sind unsere Rohre groß genug?
+Kommt in jedem Raum genug Wasser an?
+
+00:03:36.999 --> 00:03:40.529
+Und welcher Heizkörper bestimmt
+die Temperatur für das ganze Haus?
+
+00:03:42.166 --> 00:03:44.546
+Fassen wir zusammen. Die Heizlast sagt,
+
+00:03:44.546 --> 00:03:47.536
+wie viel Wärme das Haus
+am kältesten Tag braucht.
+
+00:03:47.866 --> 00:03:51.876
+Der Raum mit dem knappsten Heizkörper bestimmt,
+wie warm das Wasser sein muss.
+
+00:03:52.206 --> 00:03:56.112
+Größere Heizkörper,
+eine gedämmte Decke und neue Fenster
+
+00:03:56.112 --> 00:04:00.296
+senken diese Temperatur hier
+rechnerisch von 79 auf 55 Grad.
+
+00:04:00.626 --> 00:04:03.916
+Und ob überall genug Wasser ankommt,
+prüft die Fachkraft.
+
+00:04:05.566 --> 00:04:09.976
+Passt eine Wärmepumpe? Jetzt weißt du,
+wovon es abhängt und wo du anfangen kannst.
+
+00:04:10.306 --> 00:04:13.196
+Ob die Rechnung stimmt,
+prüft der nächste Film.

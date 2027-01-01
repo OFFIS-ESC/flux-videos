@@ -1,0 +1,171 @@
+WEBVTT
+
+00:00:04.966 --> 00:00:06.822
+Wie viel Wärme braucht ein Haus?
+
+00:00:06.822 --> 00:00:10.416
+Die Berechnung gibt eine Antwort.
+Der Zähler gibt eine andere.
+
+00:00:10.746 --> 00:00:12.116
+Welche von beiden stimmt?
+
+00:00:13.766 --> 00:00:16.595
+Wir schauen auf unser
+Beispielhaus mit viel Technik.
+
+00:00:16.595 --> 00:00:19.696
+Es ist gut gedämmt und wird
+mit einer Wärmepumpe beheizt.
+
+00:00:20.026 --> 00:00:23.476
+Alle Wände, Fenster und Räume
+sind in FLUX eingetragen.
+
+00:00:25.133 --> 00:00:29.943
+Laut Rechnung braucht es am kältesten Tag,
+bei minus 9 Grad, 4,2 Kilowatt.
+
+00:00:31.600 --> 00:00:35.210
+Nun zur Wirklichkeit. Jeder Punkt
+in diesem Diagramm ist ein Tag.
+
+00:00:35.540 --> 00:00:39.288
+Weiter links war es draußen kälter,
+weiter oben wurde mehr geheizt.
+
+00:00:39.288 --> 00:00:41.470
+Zusammen ergeben die Punkte eine Linie.
+
+00:00:43.133 --> 00:00:47.303
+Wie steil sie ist, verrät, wie viel Wärme
+das Haus bei jedem Grad weniger verliert.
+
+00:00:47.633 --> 00:00:51.266
+Gemessen sind es 135 Watt,
+berechnet waren 143.
+
+00:00:51.266 --> 00:00:54.203
+Das liegt erstaunlich nah beieinander.
+
+00:00:55.866 --> 00:00:58.676
+Trotzdem muss die Heizung
+weniger liefern als berechnet.
+
+00:00:59.006 --> 00:01:04.216
+Statt 4,2 genügen am kältesten Tag gut
+drei Kilowatt. Wo kommt der Rest her?
+
+00:01:05.866 --> 00:01:08.960
+FLUX schlüsselt es auf.
+Menschen geben Wärme ab.
+
+00:01:08.960 --> 00:01:11.796
+Kühlschrank, Computer
+und Lampen heizen mit.
+
+00:01:12.126 --> 00:01:14.846
+Und durch die Fenster kommt
+die Sonne, auch im Winter.
+
+00:01:16.500 --> 00:01:19.550
+Für die Sonne nutzt FLUX den
+Grundriss und das Wetter.
+
+00:01:19.880 --> 00:01:23.649
+Es weiß, wohin jedes Fenster zeigt
+und wie hoch die Sonne gerade steht.
+
+00:01:25.300 --> 00:01:27.949
+Mit diesem Wissen lässt sich
+auch die Heizung prüfen.
+
+00:01:28.280 --> 00:01:31.970
+Wie warm muss das Wasser in der
+Fußbodenheizung am kältesten Tag sein?
+
+00:01:33.633 --> 00:01:37.763
+Rechnet man jeden Raum einzeln,
+wären es rund 32 Grad.
+
+00:01:37.763 --> 00:01:40.363
+Nach den Messungen genügen gut 27.
+
+00:01:40.693 --> 00:01:45.423
+Die Wärmepumpe liefert knapp 28.
+Sie ist also fast genau richtig eingestellt.
+
+00:01:47.066 --> 00:01:52.676
+Sogar die Wassermenge passt. Berechnet sind
+17 Liter pro Minute, gemessen werden 18.
+
+00:01:53.006 --> 00:01:56.856
+Diese Messung ist wichtig,
+denn die Rohre im Haus kennt FLUX nicht.
+
+00:01:57.186 --> 00:02:00.076
+Erst sie zeigt,
+dass insgesamt genug Wasser fließt.
+
+00:02:01.733 --> 00:02:04.623
+Bleibt die wichtigste Frage:
+Ist es auch wirklich warm?
+
+00:02:04.953 --> 00:02:07.758
+FLUX sucht die kältesten
+Tage heraus und zeigt,
+
+00:02:07.758 --> 00:02:10.803
+wie warm es dann in den
+Räumen mit Thermometer war.
+
+00:02:12.466 --> 00:02:14.796
+Das funktioniert nicht
+nur mit einer Wärmepumpe.
+
+00:02:15.126 --> 00:02:18.290
+Auch beim Bungalow mit
+Gasheizung entsteht diese Linie,
+
+00:02:18.290 --> 00:02:20.016
+sogar aus Ablesungen von Hand.
+
+00:02:20.346 --> 00:02:23.316
+Je länger FLUX mitläuft,
+desto genauer wird sie.
+
+00:02:24.966 --> 00:02:27.096
+Liegt die Heizung
+deutlich über dem Bedarf,
+
+00:02:27.096 --> 00:02:29.425
+kannst du ihre Einstellung
+in kleinen Schritten
+
+00:02:29.425 --> 00:02:31.456
+senken und beobachten, ob es warm bleibt.
+
+00:02:31.786 --> 00:02:33.956
+FLUX verstellt hier nichts von selbst.
+
+00:02:35.599 --> 00:02:39.815
+Schauen wir noch einmal zurück.
+Die Rechnung sagt 4,2 Kilowatt.
+
+00:02:39.815 --> 00:02:42.089
+Nach der Messung genügen gut drei.
+
+00:02:42.419 --> 00:02:45.949
+Den Unterschied erklären die Menschen,
+die Geräte und die Sonne.
+
+00:02:46.279 --> 00:02:50.129
+Und an den kältesten Tagen zeigt sich,
+ob die Räume wirklich warm waren.
+
+00:02:51.766 --> 00:02:55.616
+Welche Antwort stimmt also? Beide,
+sobald man den Unterschied erklären kann.
+
+00:02:55.946 --> 00:02:57.876
+Und genau das leistet FLUX.
